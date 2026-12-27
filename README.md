@@ -34,7 +34,7 @@ It is a set of files with placeholders. There is no generator and no fork of eit
 
 ## Start a repository from it
 
-1. Copy every file into the new repository, hidden ones too. Keep `.agents/skills` a link to `.claude/skills`. Leave out this README and write your own.
+1. Copy every file into the new repository, hidden ones too. Leave out `LICENSE` as well, and choose your own; keep `.specify/LICENSE`. Keep `.agents/skills` a link to `.claude/skills`. Leave out this README and write your own.
 2. Replace each placeholder below. Each is spelled one way, so one search finds all of it: `grep -rn "{{" .` The `{{ inputs.… }}` in `.specify/workflows/` are Spec Kit's own and stay.
 3. Make the first task, "Write the constitution", and write it with `/speckit-constitution`. `.specify/memory/constitution.md` is the blank template until then.
 4. Set the repository on GitHub to delete a branch when its pull request is merged. `/next-task` relies on it.
@@ -78,4 +78,4 @@ Each can be made the other way. The steps then need the change too.
 
 ## Licence
 
-The files that come from Spec Kit keep its MIT licence. The licence of the files that are new here is not decided yet.
+MIT, in [`LICENSE`](LICENSE). The files that come from Spec Kit keep their own MIT notice, in [`.specify/LICENSE`](.specify/LICENSE).
