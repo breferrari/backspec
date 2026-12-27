@@ -36,7 +36,7 @@ It is a set of files with placeholders. There is no generator and no fork of eit
 
 1. Copy every file into the new repository, hidden ones too. Keep `.agents/skills` a link to `.claude/skills`. Leave out this README and write your own.
 2. Replace each placeholder below. Each is spelled one way, so one search finds all of it: `grep -rn "{{" .` The `{{ inputs.… }}` in `.specify/workflows/` are Spec Kit's own and stay.
-3. Write the constitution with `/speckit-constitution`. `.specify/memory/constitution.md` is the blank template until then.
+3. Make the first task, "Write the constitution", and write it with `/speckit-constitution`. `.specify/memory/constitution.md` is the blank template until then.
 4. Set the repository on GitHub to delete a branch when its pull request is merged. `/next-task` relies on it.
 5. Run `node tools/clean-up.test.mjs`.
 6. Commit and push to `main`. `/next-task` lists what can be taken from `origin/main`, so it works after this first push.
@@ -54,10 +54,10 @@ It is a set of files with placeholders. There is no generator and no fork of eit
 | `{{required reading}}` | The documents to read before work, one bullet each | `AGENTS.md` |
 | `{{checks}}` | The commands that must pass before a commit that changes code | `AGENTS.md`, under Checks. The skills link to that heading, so keep its name |
 | `{{rules for code}}` | The rules for code, or where they are written | `AGENTS.md`, under Checks |
-| `{{principles}}` | The numbers of the constitution's principles, such as `I to VI` | The `speckit-analyze` skill |
 
 Not placeholders, but yours to set:
 
+- **A repository with no code yet** has no checks. Say so under Checks in `AGENTS.md`, and that the pull request with the first code brings them. Keep the heading.
 - **Build folders.** `tools/clean-up` has a list named `spare`. Add what a build makes again, so that it is no reason to keep a merged worktree. Add a case for each to the test.
 - **The port of the board,** `default_port` in `backlog/config.yml`, if several repositories show their board at once.
 - **Specs from before this flow.** The template is for a repository that starts with the flow. One that has older specs has to write for itself what stands in for their missing milestone, plan of tasks and "Shape ..." task.

@@ -198,7 +198,7 @@ Focus on high-signal findings. Limit to 50 findings total; aggregate remainder i
   - An edge case or table row is also covered by a covered requirement that says the same
   - A task that only checks the finished program does not cover what has to be built
 - Steps of the plan without a task, and tasks that serve no requirement, no principle and no step of the plan
-- Principles no task names: for each principle of the constitution, {{principles}}, find the tasks whose work could break one of its MUST rules. Each names the principle by number in its criteria, because the test of an earlier task covers only what existed then, and one in a later task comes too late. The exception is a test that by its own words covers all code to come, such as one that reads every import
+- Principles no task names: for each principle of the constitution, find the tasks whose work could break one of its MUST rules. Each names the principle by number in its criteria, because the test of an earlier task covers only what existed then, and one in a later task comes too late. The exception is a test that by its own words covers all code to come, such as one that reads every import
 
 #### F. Inconsistency
 
